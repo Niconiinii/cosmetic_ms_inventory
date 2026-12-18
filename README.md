@@ -1,0 +1,1 @@
+# cosmetic_ms_inventory
